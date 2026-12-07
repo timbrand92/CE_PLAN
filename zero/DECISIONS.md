@@ -988,6 +988,8 @@ Tim's decisions for this plan, in his words, dated. Numbers are never reused. A 
 
 **D-478** (Mon 7 Dec 2026, filed 3:19 pm by the clock; TIM, in the control room, answering "do you want a second AutoCAD on another computer, so tests can run during your working day instead of only at night", the control room's pick being Not now: "Not now"). NO SECOND AUTOCAD FOR NOW. Engine test runs happen outside Tim's hours on his PC, with his AutoCAD closed. Not ruled out for later; raise it again only if night runs prove too slow.
 
+**D-479** (Mon 7 Dec 2026, filed 3:22 pm by the clock; TIM, in the control room, answering whether to save round 30's unsaved fixes onto a side branch, kept apart from the main version until tested: "Yes, save them"). ROUND 30 IS SAVED TO A SIDE BRANCH. The build room commits the drawing-damage fixes the builders finished on 25 Nov (left uncommitted at the pause, D-474) onto a side branch of their own, as they are, and pushes it. Nothing from it reaches the main version except the everyday fixes inside it, each only after its tests and engine run pass. Nothing is discarded.
+
 ## Not decided (asked or raised, no decision yet)
 
 1. Whether Stage 1's civil explanation is approved (Tim moved on to the design without saying "approve"). **Settled by D-117.**
