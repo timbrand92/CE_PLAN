@@ -986,6 +986,8 @@ Tim's decisions for this plan, in his words, dated. Numbers are never reused. A 
 
 **D-477** (Mon 7 Dec 2026, filed 3:17 pm by the clock; TIM, in the control room, answering "Once the everyday faults pass, will you try an early Pit and Pipe yourself for ten minutes on a test drawing": "Yes, I'll try it"). TIM TRIES AN EARLY PIT AND PIPE HIMSELF. Once the everyday wrong-figure and drawing-damage fixes have passed their engine runs and are in the main version, the build room prepares a build ready to install and a one-page, ten-minute try sheet in drafting words (draw a pit, draw a pipe, join, move, change a size, Undo, save and reopen), on a made-up test drawing, never a job drawing. This is an exception, for this early try, to his rule that AI does all the testing; that rule otherwise stands, and his try does not by itself count as Accepted. NOT covered by this yes: the install itself. Nothing is installed until Tim says so in his own words at the time, with AutoCAD closed, and the installed file is checked against the built one. Full AutoCAD is still not started by any room.
 
+**D-478** (Mon 7 Dec 2026, filed 3:19 pm by the clock; TIM, in the control room, answering "do you want a second AutoCAD on another computer, so tests can run during your working day instead of only at night", the control room's pick being Not now: "Not now"). NO SECOND AUTOCAD FOR NOW. Engine test runs happen outside Tim's hours on his PC, with his AutoCAD closed. Not ruled out for later; raise it again only if night runs prove too slow.
+
 ## Not decided (asked or raised, no decision yet)
 
 1. Whether Stage 1's civil explanation is approved (Tim moved on to the design without saying "approve"). **Settled by D-117.**
