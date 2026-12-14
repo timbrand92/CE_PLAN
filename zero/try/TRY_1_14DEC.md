@@ -46,11 +46,15 @@ Second message: "INVERT TEXT HAS THE CORREECT GRIPS BUT THEYRE TOO SMALL CURRENT
 
 Third message: "SAME WITH ALL CUSTOM GRIPS"
 
+Fourth message: "THGE ARROW SPAZZES OUT ON WEIRD SITUATIONS WITH THE CUSTOM GRIP"
+
+Fifth message: "IT SHOULD ESSENTIALLY BLUETOOTH TO THE PIPE SO RUNNING ALPONG MOVES IT ALONG THE PIPE NO MATTER IF IT GOES AROUND THE BEND"
+
 ## What his screen picture shows (the control room's description)
 
 A two-leg pipe (a long leg and a short leg meeting at a sharp corner) that joins neither pit, labelled "100 DIA. UPVC PIPE AT 1 IN 100 MIN." with a flow arrow; red invert texts "IL 19.00" and "IL 18.92" lying on the pipe line. A square pit at the left with an EMPTY number circle above it and "CL 5.00" well away to the upper right. The number "P1" sitting alone at the bottom middle, far from any pit. A grated pit at the right with "CL 10.00" well away to the upper right, its number circle "P2" BELOW it and an amber warning triangle beside the circle.
 
-## The control room's reading: 3 things work, 17 faults
+## The control room's reading: 3 things work, 19 faults
 
 Works (his words): pit insertion; the grip; the pit label moving to the next available spot. "The overall UI is better."
 
@@ -73,10 +77,12 @@ Faults:
 15. Double-clicking a pit opened another window (not the tool's own; which window is not yet known).
 16. Changing a pit's size with TRYPT: the number and the cover level text do not move with the new size.
 17. Custom grips are the right ones but too small, on the invert text and on all custom grips.
+18. The flow arrow jumps about when dragged by its custom grip in some situations.
+19. Wanted (his words above): the arrow stays tied to the pipe; dragging its grip slides it along the pipe, round bends too.
 
 ## What this says about the tests
 
-On 8 Dec the board said 16 of 17 everyday faults were fixed and 14 proven in the windowless engine. Ten minutes of real use found 17 faults. The tests proved what they checked; they did not check ordinary use in the real windows. Several of these (the decimal point, lag, window layout, grip size, double-click) cannot be seen by the windowless engine at all.
+On 8 Dec the board said 16 of 17 everyday faults were fixed and 14 proven in the windowless engine. Ten minutes of real use found 19 faults. The tests proved what they checked; they did not check ordinary use in the real windows. Several of these (the decimal point, lag, window layout, grip size, double-click) cannot be seen by the windowless engine at all.
 
 Logs: the tool writes no log file. Only two small settings files were written during the try (window places and the last pit lid). There is nothing more to read than the command line Tim pasted.
 
