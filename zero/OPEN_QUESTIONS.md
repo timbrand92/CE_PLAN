@@ -29,6 +29,7 @@ What is still not known. Each says who or what can answer it. Numbers are never 
 **Q-023** Which tool checks how a small build looks against a finished job (D-489)? Suggested to Tim on 27 Dec 2026, not agreed: Skydive when he is at the PC, Codex's own screen control when he is away. Reported from web pages, not tried: nothing was found that lets Codex start Skydive. D-481 leaves Codex off. **ANSWERED 27 Dec 2026, 11:13 am, by D-489:** that split, agreed and not tried.
 **Q-024** May one typed yes from Tim in the build chat cover all background test runs of a version, in place of a yes each time (D-489, rule 1.9)? Raised 27 Dec 2026; not yet asked. Status: open.
 **Q-025** Does the build wait for Tim's yes to the final product document (D-490, D-491)? He took his review off the standards, and did not say about this document. Raised 27 Dec 2026; not yet asked. Status: open.
+**Q-026** How is the one CE pit and the one CE pipe built (D-492): a true custom object, or a plain container run by the plug-in's code? Two agents are arguing it. The answer also settles whether D-228 and D-396 change for the pit, and D-094 if the custom object wins. Raised 27 Dec 2026. Status: open.
 
 ## For files not yet read (a study can answer)
 
