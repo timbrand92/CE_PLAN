@@ -95,9 +95,9 @@ Each tool in a release gets its own interview, design record and mock-up before 
 
 ## 9. What this concept deliberately leaves out
 
-1. No automatic design (no auto-routing, no auto-sizing). It shows, checks and carries; the engineer designs.
+1. No automatic design (no auto-routing, no auto-sizing). It shows, checks and carries; the engineer designs. **SUPERSEDED 27 Dec 2026 by D-491: Claude does all of the design, drafting and presentation; engineers and drafters double-check, with commands for small changes by hand.**
 2. No import of other firms' drawings in the first releases.
-3. No AI features in the first releases; where they come later they read documents into drafts a person places (R-54).
+3. No AI features in the first releases; where they come later they read documents into drafts a person places (R-54). **SUPERSEDED 27 Dec 2026 by D-491.**
 4. No approval-state tracking beyond the issue stamp and revision row.
 
 ## 11. How it reaches the user, and how automation is encouraged (draft, answering D-043)

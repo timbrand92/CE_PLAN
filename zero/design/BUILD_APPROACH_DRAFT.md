@@ -6,7 +6,7 @@
 
 1. Pits, pipes, inlets and tanks are separate elements that join; each holds its own facts once; parts move on their own (D-031, D-037).
 2. Everything shown is read from those facts; standards in one office list; council, then AS 3500.3, then office (D-002, D-013, D-022).
-3. The engineer designs; the plugin shows, checks, carries and suggests (CONCEPT section 11).
+3. The engineer designs; the plugin shows, checks, carries and suggests (CONCEPT section 11). **SUPERSEDED 27 Dec 2026 by D-491: Claude designs; engineers and drafters double-check.**
 4. What prints is ordinary AutoCAD objects, the office's own blocks and layouts (D-015, D-039).
 
 ## Build (confidence: medium until the trials are run)
