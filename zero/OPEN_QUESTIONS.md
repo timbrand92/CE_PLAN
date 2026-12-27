@@ -23,6 +23,9 @@ What is still not known. Each says who or what can answer it. Numbers are never 
 **Q-017** The live drawing that shows nothing without the plugin (P-04): does Tim want it looked at now, and may it be used as a research case? Status: open. **ANSWERED 16 Nov 2026 (evening): ruled "Keep it as a test case" (PARKING_LOT P-04); the file location is still wanted (board W-037).**
 **Q-018** Sleeve class wording: SEWER CLASS or SN8? (Source: archived chat "CE_ACAD / Tim / interview and ideas", as it stood Fri 20 Nov 2026; filed 25 Nov 2026 by the TimOS control room on Tim's instruction.) Status: open; asked when its tool graduates.
 **Q-019** Can a pipe number be reused after erasing? (Source: same archived chat; filed 25 Nov 2026.) Status: open; asked when its tool graduates.
+**Q-020** Standards first (D-488): do the Pit and Pipe faults already in hand (D-475, D-487) carry on while the standards are written, or wait? Raised 27 Dec 2026. Status: open.
+**Q-021** Which "CE standards handbook" did Tim mean on 27 Dec 2026 (D-488)? He has been asked. Lead, not an answer: "the design handbook" was read on 16 Nov as the office Civil and Drainage Design Guidebook v1.3 (`evidence\STAGE1_GUIDEBOOK_NOTES.md`). Status: open.
+**Q-022** Tim wants Claude to design as well as draft (D-488); `design\CONCEPT.md` section 11 says no automatic design. What may Claude work out by itself, and what does an engineer decide or sign? Status: open.
 
 ## For files not yet read (a study can answer)
 
