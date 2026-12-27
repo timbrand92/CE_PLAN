@@ -26,6 +26,7 @@ What is still not known. Each says who or what can answer it. Numbers are never 
 **Q-020** Standards first (D-488): do the Pit and Pipe faults already in hand (D-475, D-487) carry on while the standards are written, or wait? Raised 27 Dec 2026. Status: open.
 **Q-021** Which "CE standards handbook" did Tim mean on 27 Dec 2026 (D-488)? He has been asked. Lead, not an answer: "the design handbook" was read on 16 Nov as the office Civil and Drainage Design Guidebook v1.3 (`evidence\STAGE1_GUIDEBOOK_NOTES.md`). Status: open.
 **Q-022** Tim wants Claude to design as well as draft (D-488); `design\CONCEPT.md` section 11 says no automatic design. What may Claude work out by itself, and what does an engineer decide or sign? Status: open.
+**Q-023** Which tool checks how a small build looks against a finished job (D-489)? Suggested to Tim on 27 Dec 2026, not agreed: Skydive when he is at the PC, Codex's own screen control when he is away. Reported from web pages, not tried: nothing was found that lets Codex start Skydive. D-481 leaves Codex off. Status: open.
 
 ## For files not yet read (a study can answer)
 
