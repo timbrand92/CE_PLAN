@@ -11,6 +11,7 @@ After a night in which 359 Codex jobs closed 1 of 25 root causes, the release is
 3. **Stage 1 is done when:** every blocking cause that touches Parts 1 to 3 is merged; its owed-in-AutoCAD list has passed on test copies with the night scripts made safe; Tim's supervised check of PIT, PP and CD is done; and Tim has placed pits and pipes himself on a test copy and said so.
 4. **ADDED 26 Dec 2026 (D-486), the next build (order SUPERSEDED 27 Dec 2026 by D-488: after the standards):** one command that reads Claude's run sheet, shows the pits and pipes in preview, draws them on Tim's OK, and one U takes them back. In the plan only: not started, and it does not move Stage 1 or Stage 2 until the control room has placed it with Tim.
 5. **ADDED 27 Dec 2026 (D-488): the standards first, then the plugin is built from them.** The scope and the two stages above are unchanged. Open: whether the Pit and Pipe faults already in hand carry on meanwhile (Q-020).
+6. **CHANGED 27 Dec 2026 (D-490): the order above is SUPERSEDED.** Prove the standards, Tim reviews them, the final product document is written, then the build: pipes, then pits, then each next piece, checked with the ones before it. Until that document exists this page is its input, not the work list, and nothing on it is being built.
 
 ## 1. The job
 
