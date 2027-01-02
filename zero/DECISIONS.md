@@ -1064,6 +1064,64 @@ Tim's decisions for this plan, in his words, dated. Numbers are never reused. A 
 
 **D-515** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) FILING THESE. Asked "May I file today's rulings in the CE plan's decisions list?": "Yes, file them". Job numbers only, no client, street or staff names. The drafts these came from are in the workshop folder for the standards booklet, not in this repository; no engineer has read them. The board was not edited by the filing chat.
 
+**D-516** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) AS-BUILT SURVEY OF A NEW COUNCIL DRAIN (engineering choice 32, second half). "The contractor". Ordered and paid by the contractor, as the drawing notes say.
+
+**D-517** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) OWNER'S MAINTENANCE PAGE. "Every detention or pump job". One page: parts coloured, what to clean and how often, allowed flow and storage.
+
+**D-518** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) ROOF WATER INTO A BASEMENT PUMP WELL. "Allowed if sized for it". This differs from engineering chapter E12.01.5 (proposed: barred unless four tests pass, resting on AS/NZS 3500.3:2018 clause 8.1). The chapter has NOT been changed; an engineer should read that clause first.
+
+**D-519** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) WHO TO ASK, IN THE NEW-STAFF SECTION. "By role". Never by name.
+
+**D-520** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) STRUCTURAL IN THE BOOKLET. "Not yet". Civil first; structural waits.
+
+**D-521** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) COVER OVER A PIPE (engineering choice 23). "Outside top". Measured to the true outside top of the pipe, wall included. Correction on file: the wall thickness quoted in the question was the chat's illustration, not a sourced figure.
+
+**D-522** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) AS/NZS 3500.3 EDITION (engineering choice 34). "Keep citing 2018". The 2025 edition is not bought.
+
+**D-523** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) REVISION LETTER AT CONSTRUCTION ISSUE (presentation choice 4). "Same letter". Kept when nothing moved after approval.
+
+**D-524** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) STEP IRONS. "Deeper than 900 mm". One office figure. This replaces the 1.0 m in D-136.
+
+**D-525** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) WHAT THE PROGRAM MAY DO WITH NOBODY WATCHING. "Also send routine requests". It reads, works the sums, drafts and checks, and may itself send the Before You Dig search and the four questions to council. It never signs, pays or sends anything else. Nothing is built or switched on by this answer.
+
+**D-526** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) 2,500 L TANK AT KINGSTON. "500 L" counted as detention, as chapter E11.01.5 proposes.
+
+**D-527** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) GRADES FOR A CHECKER'S FINDINGS. "Yes, three": Stop, Fix before issue, Note. Any Stop holds the job.
+
+**D-528** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) CHECKER'S RECORD. "Yes, in Engineering\Comps". One page for each checked revision.
+
+**D-529** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) THE TEMPLATE'S RBS CHECKLIST FOLDER. "Surveyor's checklist". It holds the building surveyor's checklist and our answers.
+
+**D-530** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) ISSUED PDF FILE NAME. "Same as drawing file". Job number, CVL, revision, then address and suburb. The issue folder keeps date, CVL, revision and stage.
+
+**D-531** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) GARAGE FLOOR AND THE GROUND OUTSIDE. Typed: "150mm below ground surface level not including areas like driveway which must grade away away from garage opening". Asked which reading, he chose "Ground 150 below floor": the ground beside the garage sits 150 mm below the garage floor; the driveway is the exception and must grade away from the opening. The testing found no code clause behind 150; it is an office rule.
+
+**D-532** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) THE 2019 STORMWATER DRAFTING CHECKLIST. "Superseded, replace it". Part 0 and the booklet's check lists take its place.
+
+**D-533** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) RETIRED LINES IN THE OFFICE SHEETS ON SHAREPOINT. "You or an engineer". A person edits the live sheets; the chat supplies old and new words only.
+
+**D-534** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) LAYING OUT THE NEW PARTS AS BOOKLET PAGES. "Now, marked DRAFT".
+
+**D-535** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) WHO READS THE NEW DRAFTS. "An independent AI check first", then Tim reads what is left. The check ran the same night: 1 Stop, 24 Fix, 37 Note; 262 of 270 citations right.
+
+**D-536** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) ROUNDING IN THE STORAGE SUM. "Unrounded in the sum", rounded only when printed. Re-asked after the chat corrected a claim it could not source; "Still unrounded". This differs from D-284 if D-284 rounds first; not yet compared line by line.
+
+**D-537** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) SCALE BOX ON A SHEET WITH NOTHING TO SCALE. "Yes": it may read ALL VIEWS NOT TO SCALE; the box is never blank.
+
+**D-538** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) WHO SIGNS A REGULATION 126 CERTIFICATE. "Registered engineers only", for the discipline they designed or checked.
+
+**D-539** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) THE TEMPLATE'S DBYD FOLDER NAME. "Leave it". Only notes and checklists change to Before You Dig.
+
+**D-540** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) INTAKE SHEET SIGN-OFF LINES AND 'ANYTHING ODD' BOX. "Keep both".
+
+**D-541** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) FIVE-DAY FIRST WEEK FOR A NEW STARTER. "Yes, try it" on the next starter, then mark it up.
+
+**D-542** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) SITE VISITS BY STAFF. "Visit, no written rule". Staff do go to site at times; nothing is written.
+
+**D-543** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) REGULATION 126 CERTIFICATE WORDING. "Yes, use the office form". The booklet quotes the office form. Not yet done; the form has not been opened.
+
+**D-544** (Sun 3 Jan 2027; TIM, clicked unless shown as typed, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed 1:29 am by the clock) CODEX LOOKING AT AUTOCAD. Typed: "get codex to open and control what it sees and does", then clicked "Run it again". A one-off exception to the rule that no chat starts or drives AutoCAD: the Codex CLI's screen control may start AutoCAD and look only, on throwaway copies in the workshop folder, never a job folder. RESULT OF THE FIRST LOOK, said plainly: the look-only instruction was broken. A plugin clean-up ran on the throwaway copy (purge, text tidy, save). The coded original was not touched. Opening a real job drawing in that AutoCAD could do the same to it.
+
 ## Not decided (asked or raised, no decision yet)
 
 1. Whether Stage 1's civil explanation is approved (Tim moved on to the design without saying "approve"). **Settled by D-117.**
