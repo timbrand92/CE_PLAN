@@ -1018,6 +1018,52 @@ Tim's decisions for this plan, in his words, dated. Numbers are never reused. A 
 
 **D-493** (Sun 27 Dec 2026, his words 11:25 and 11:26 am by the clock; TIM, by voice in his main Claude Duet chat: "I'm sick and tired of you having rules. You've got tools like Claude and Codex. that work amazingly. One shouldn't just be the checker and one shouldn't just be the builder. We need to use them collaboratively to find the end product." and "There's no strict rules."). CLAUDE AND CODEX WORK ON THE PLUGIN TOGETHER, NO FIXED ROLES: both can design, build, test and challenge each other. SUPERSEDES: D-481 ("Leave Codex off"); in D-489, "Codex is agreed here for the look check only"; and the 25 Nov 2026 line in his own saved instructions that Codex is called for independent checks only (that line is not in this plan). OUR READING, NOT HIS WORDS: he was talking about who does what, so installs, plugin deploys and AutoCAD's settings and licence (rule 1.9) still need his yes, and the two don't edit one file at the same time. Merging was not discussed and stays as it is. The order stays D-491's. The Windows set-up D-481 describes is still his to run or not. The board is not touched by this entry; the control room adds its line.
 
+## Standards booklet: start of job, checking and the program (2 and 3 Jan 2027)
+
+**D-494** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHO ASKS COUNCIL FOR THE LEGAL POINT OF DISCHARGE. "Depends on the job". No fixed rule; the intake sheet says who asks on each job.
+
+**D-495** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) BEFORE YOU DIG SEARCH. "Drafter, every job". The drafter lodges it at set-up on every civil job and files each reply in the job's Civil folder.
+
+**D-496** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHO ORDERS THE SOIL REPORT. "Depends on the job". The intake sheet says who gets it on each job.
+
+**D-497** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) STARTING ON TOWN PLANNING DRAWINGS. "Start on planning, mark it". Civil work may start on town planning drawings as PRELIMINARY only; no council issue until working drawings and final CAD are in.
+
+**D-498** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHERE THE SET-UP SHEET IS SAVED. "Electronic Issue". In a dated Set Up folder with the other issues.
+
+**D-499** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) CIVIL DRAWING FILE NAME. "Yes, with address". The name carries the address, as the office checklist of December 2025 says; the booklet's steps 15 and 30 are to change to match. Not yet changed.
+
+**D-500** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) INTAKE SHEET. "Yes, one page". A one-page intake sheet is started at the first step of every job: kind of job, one-line scope, what is by others, who asks council and who orders the soil report.
+
+**D-501** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) FIRST GRAVITY TEST. "The sum". The office test is the sum in the booklet's step 2 (join level, fall, pits, pipe, cover). The 2021 sheet's "0.8 m of fall" rule of thumb is retired.
+
+**D-502** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) DRIVEWAY SLAB WHERE WE SPECIFY IT. "125 mm". 125 thick, SL82, 32 MPa, as the booklet and E19.01.1. The 2021 sheet's 100 mm is retired.
+
+**D-503** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) NAME OF THE SERVICES SEARCH. "Before You Dig". Notes and checklists use the service's current name. The template folder name was not asked about and is unchanged.
+
+**D-504** (Sat 2 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHICH COUNCILS ARE ASKED FOR FLOW AND STORAGE FIGURES. "Every council". Every council, on every job; the 2021 sheet's three-council list is retired.
+
+**D-505** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHERE THE INTAKE SHEET IS SAVED. "Yes, Admin". In the job's Admin folder, as the job number followed by _Intake.pdf.
+
+**D-506** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) SITE VISITS (engineering choice 32, first half). "When asked". An engineer goes to site only when a permit or council asks; on every other job the builder is asked for photos before backfill. Who orders the as-built survey was not asked and stays as in use.
+
+**D-507** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHO CHECKS THE SUMS (engineering choice 31). "Second engineer, some". A second engineer checks detention, pumps and anything council will own; on other jobs the same engineer re-checks next day with the release list.
+
+**D-508** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) COUNCIL DRAIN LEVEL AT DESIGN STAGE (engineering choice 30). "Indicative, marked". Design may go ahead on an indicative level, printed APPROX. with the note, and measured before the construction issue.
+
+**D-509** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHERE THE PROGRAM'S JOB RECORD LIVES. "In the job folder". One file beside the drawing in the job's Civil folder.
+
+**D-510** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) NEW DRAIN IN THE STREET, COUNCIL SILENT. "Class 2". Class 2 concrete pipe unless council says otherwise. Engineering chapter E16.04.2 says class 4, or class 3 with 100 of bed; it has NOT been changed, and an engineer should read its council sources before it is.
+
+**D-511** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) DRAWING AGAINST JOB RECORD. "The record". When they disagree the record wins: a pit moved by hand is put back into the record, and levels and cover are worked again, before the sheet is plotted.
+
+**D-512** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) WHAT THE PROGRAM IS BUILT TO DO FIRST. "Draw one job". One pit and pipe job drawn in AutoCAD from the run list and laid beside sheet C01. This sets the order only; it does not lift any pause or approve any install.
+
+**D-513** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) NEXT FULL WORKED JOB FOR THE BOOKLET. "Basement with pump".
+
+**D-514** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) PASS MARK BEFORE THE PROGRAM'S CHECK IS TRUSTED LIKE A SENIOR CHECKER'S. "All Stops, under 10% false". It finds every Stop-grade fault planted in 20 real jobs, and fewer than 1 in 10 of the Stops it raises are false.
+
+**D-515** (Sun 3 Jan 2027; TIM, clicked, in the chat "CE_CIVIL / standards-booklet / plan / 01"; filed Sun 3 Jan 2027, 12:42 am by the clock) FILING THESE. Asked "May I file today's rulings in the CE plan's decisions list?": "Yes, file them". Job numbers only, no client, street or staff names. The drafts these came from are in the workshop folder for the standards booklet, not in this repository; no engineer has read them. The board was not edited by the filing chat.
+
 ## Not decided (asked or raised, no decision yet)
 
 1. Whether Stage 1's civil explanation is approved (Tim moved on to the design without saying "approve"). **Settled by D-117.**
